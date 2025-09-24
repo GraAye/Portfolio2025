@@ -1,0 +1,5 @@
+body {
+  background: linear-gradient(to right, white 50%, black 50%) !important;
+  margin: 0;
+  height: 100vh;
+}
